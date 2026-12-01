@@ -1,6 +1,6 @@
 ---
 name: sudden
-description: Use when the user wants Sudden integrated, configured, validated, or troubleshot in their codebase, or wants to analyze live or on-demand playback with Sudden's standalone Playback Analysis script. This skill equips the agent to read the relevant Sudden docs, choose the right integration path for the codebase, implement it directly, and verify it.
+description: Use when the user wants Sudden integrated, configured, validated, or troubleshot in their codebase, or wants to analyze video playback with Sudden's standalone Playback Analysis script. This skill equips the agent to read the relevant Sudden docs, choose the right integration path for the codebase, implement it directly, and verify it.
 ---
 
 # Sudden
@@ -21,7 +21,7 @@ Use this skill to implement Sudden or its standalone Playback Analysis in the us
    - Check whether they already exist in config, env, or project secrets.
    - If they are missing, tell the user early which values are needed or likely needed.
 4. Choose the relevant documentation path from the sitemap, using the documentation map below as a curated starting point:
-   - standalone Playback Analysis for live or on-demand video
+   - standalone Playback Analysis
    - broad setup
    - framework-specific integration
    - service worker integration
@@ -47,7 +47,7 @@ Use the [Sudden documentation sitemap](https://docs.sudden.network/sitemap.xml) 
 
 | Task | Primary doc | Also read |
 | --- | --- | --- |
-| Standalone Playback Analysis for live or on-demand video | https://docs.sudden.network/playback-analysis/ | Client ID; Security and privacy |
+| Standalone Playback Analysis | https://docs.sudden.network/playback-analysis/ | Client ID; Security and privacy |
 | First integration or broad setup | https://docs.sudden.network/getting-started/ | Framework-specific page; Service worker |
 | JavaScript or TypeScript integration | https://docs.sudden.network/javascript-client/ | Service worker |
 | React integration | https://docs.sudden.network/react-client/ | Service worker |
