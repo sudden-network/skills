@@ -14,7 +14,7 @@ Use this skill to implement Sudden or its standalone Playback Analysis in the us
    - Is the request for standalone Playback Analysis or full Sudden peer-assisted delivery?
    - What framework or runtime does the app use?
    - Where is the app entry point or top-level layout?
-   - Where does video playback happen?
+   - Where does video playback happen, and what media format and delivery workflow does it use?
    - Does the app already use a service worker?
    - Where should Sudden configuration live in this project?
 3. Identify any Sudden-specific values or onboarding inputs that the integration will likely need.
@@ -48,7 +48,7 @@ Use the [Sudden documentation sitemap](https://docs.sudden.network/sitemap.xml) 
 | Task | Primary doc | Also read |
 | --- | --- | --- |
 | Standalone Playback Analysis | https://docs.sudden.network/playback-analysis/ | Client ID; Security and privacy |
-| First integration or broad setup | https://docs.sudden.network/getting-started/ | Framework-specific page; Service worker |
+| First integration or broad setup | https://docs.sudden.network/getting-started/ | Compatibility; Framework-specific page; Service worker |
 | JavaScript or TypeScript integration | https://docs.sudden.network/javascript-client/ | Service worker |
 | React integration | https://docs.sudden.network/react-client/ | Service worker |
 | Service worker integration | https://docs.sudden.network/service-worker/ | Getting started |
@@ -68,6 +68,7 @@ Use the [Sudden documentation sitemap](https://docs.sudden.network/sitemap.xml) 
 ## Guardrails
 
 - Treat the documentation as the source of truth for package names, function names, props, config fields, and supported capabilities.
+- Confirm the documented media format and browser compatibility constraints before integrating full Sudden peer-assisted delivery.
 - Do not invent onboarding values or deployment-specific credentials.
 - If a required Sudden value is missing, tell the user exactly what is missing, then integrate as far as possible with a clear placeholder or env hook if the value is still unavailable.
 - For Playback Analysis only, use the standalone script path; do not initialize the full Sudden JavaScript client or install a service worker unless the user also asks for peer-assisted delivery.
