@@ -59,7 +59,7 @@ Use the [Sudden documentation sitemap](https://docs.sudden.network/sitemap.xml) 
 | Task | Doc | Use when |
 | --- | --- | --- |
 | Browser and capability limits | https://docs.sudden.network/compatibility/ | The agent needs compatibility boundaries or environment checks |
-| Security, privacy, DRM, storage, and CSP boundaries | https://docs.sudden.network/security/ | The agent needs privacy disclosures, resource-use guidance, content-protection boundaries, or site security requirements |
+| Security, privacy, DRM, storage, and CSP boundaries | https://docs.sudden.network/security/ | The agent needs privacy disclosures, resource-use guidance, content-protection boundaries, or site security requirements. For data collection, see [Operational data and compliance](https://docs.sudden.network/security/#operational-data-and-compliance). |
 | Smoke test and offload validation | https://docs.sudden.network/seeing-results/ | The agent needs rollout checks or wants to verify Sudden is active |
 | Integration hygiene | https://docs.sudden.network/best-practices/ | The agent wants rollout or integration guidance |
 | Troubleshooting | https://docs.sudden.network/troubleshooting/ | The agent is debugging low offload, CSP issues, or integration problems |
