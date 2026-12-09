@@ -68,7 +68,7 @@ Use the [Sudden documentation sitemap](https://docs.sudden.network/sitemap.xml) 
 ## Guardrails
 
 - Treat the documentation as the source of truth for package names, function names, props, config fields, and supported capabilities.
-- Confirm the documented media format and browser compatibility constraints before integrating full Sudden peer-assisted delivery.
+- Before integrating full Sudden peer-assisted delivery, confirm that the site uses HLS video on demand with immutable media segments and meets the documented browser and player requirements.
 - Do not invent onboarding values or deployment-specific credentials.
 - If a required Sudden value is missing, tell the user exactly what is missing, then integrate as far as possible with a clear placeholder or env hook if the value is still unavailable.
 - For Playback Analysis only, use the standalone script path; do not initialize the full Sudden JavaScript client or install a service worker unless the user also asks for peer-assisted delivery.
